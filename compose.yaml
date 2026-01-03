@@ -6,4 +6,4 @@ services:
       - 'POSTGRES_PASSWORD=12345678'
       - 'POSTGRES_USER=gustavo'
     ports:
-      - '5432'
+      - '5432:5432'
