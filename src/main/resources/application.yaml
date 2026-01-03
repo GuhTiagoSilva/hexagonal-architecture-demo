@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: "hexagonal-architecture-demo"
+  datasource:
+    username: ${POSTGRES_USER:gustavo}
+    password: ${POSTGRES_PASSWORD:12345678}
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/tasksdb}
+  jpa:
+    ddl-auto: update
+
